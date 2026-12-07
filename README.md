@@ -15,7 +15,7 @@ This repository explores fundamental Linear Algebra. It covers vectors and geome
 | 8      | Structure of Linear Systems                 | `four_subspace_bases(matrix)`      |
 | 9      | Determinants and Invertibility              | `determinant_cofactor(matrix)`      |
 
-To run these programs, first be in their folder. Then, compile with `python3 -m py_compile main.py`. Lastly, run it with `python3 main.py`.
+To run these programs, first be in their folder (i.e M1). Then, compile with `python3 -m py_compile module_1.py` (replace 1 with the section to be compiled). Lastly, run it with `python3 module_1.py`.
 
 This project was one of my first projects to investigate "theoretical" mathematics. Many concepts, like span and invertibility, exist differently than in previous CS mathematics. Even compared to things like discrete math (which is much easier to implement in my opinion), the topics here were harder to wrap my head around at times. Having it operate in code helped my understanding very much.
 
